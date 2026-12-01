@@ -20,7 +20,7 @@ http:
       - name: weight
         type: text
         value: "14250.5"
-      - name: file
+      - name: images
         type: file
         value:
           - fixtures/1.jpg
