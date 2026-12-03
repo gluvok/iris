@@ -16,7 +16,7 @@ http:
     data:
       - name: vehicle_number
         type: text
-        value: MH12AB1234
+        value: MH12AB1222
       - name: weight
         type: text
         value: "14250.5"
